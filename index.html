@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salman Tahir | Software engineering portfolio</title>
+  <meta name="description" content="Explore Salman Tahir’s Python,
+  machine learning and web development projects at NUST.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header id="top">
+  <a href="#about" aria-label="Salman Tahir home">ST /</a>
+  <nav aria-label="Main">
+    <a href="#skills">Skills</a>
+    <a href="#projects">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" type="button">Dark mode</button>
+</header>
+<main>
+  <section id="about">
+    <div>
+      <small>ABOUT / NUST</small>
+      <h1>Salman Tahir</h1>
+      <p>I study software engineering at NUST. I build small tools
+      for everyday problems, from tracking expenses to exploring data.</p>
+      <a href="#projects">Explore my work ↓</a>
+    </div>
+    <img src="orbit.svg" width="320" height="260"
+         alt="Intersecting orbits around a pair of code brackets">
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li><li>pandas</li><li>scikit-learn</li>
+      <li>HTML</li><li>CSS</li><li>JavaScript</li>
+    </ul>
+  </section>
+  <section id="projects">
+    <h2>Selected work</h2>
+    <div class="cards">
+      <article>
+        <small>01 / PYTHON</small>
+        <h3>Expense tracker</h3>
+        <p>See where money goes each month with a CSV ledger.</p>
+        <a href="https://github.com/salmantahirr/Python-Winter-Internship/blob/main/week4.py">Read code ↗</a>
+      </article>
+      <article>
+        <small>02 / DATA</small>
+        <h3>Palmer penguins</h3>
+        <p>Compare two models that identify penguin species.</p>
+        <a href="https://github.com/salmantahirr/ML-Winter-Internship">See analysis ↗</a>
+      </article>
+      <article>
+        <small>03 / WEB</small>
+        <h3>This portfolio</h3>
+        <p>Switch themes and try a responsive grid on any screen.</p>
+        <a href="https://github.com/salmantahirr/Web-Winter-Internship">View source ↗</a>
+      </article>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <form>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email"
+        aria-describedby="status" required></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <p id="status" role="status">Local preview only. Nothing is sent.</p>
+      <button>Preview message</button>
+    </form>
+  </section>
+</main>
+<footer>Salman Tahir / Portfolio
+  <a href="https://github.com/salmantahirr">GitHub ↗</a>
+</footer>
+<a id="back" href="#top" hidden>↑ Back to top</a>
+</body>
+</html>
